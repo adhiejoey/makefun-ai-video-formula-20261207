@@ -1,0 +1,9 @@
+THE 3-LOCK FORMULA — AI ANIMATION VIDEO
+
+1. CHARACTER: Milo sheet (3-view), Midjourney v6.1, seed 42. LOCK-BLOCK, every prompt: "Milo, orange tabby, big green eyes, blue knitted scarf, Pixar-style 3D, soft warm light." TRICK: sheet as --cref --cw 100 + seed 42 every scene, never re-describe Milo; if scarf/eye color drifts, re-gen at seed 42.
+2. PROMPT TEMPLATE: "[LOCK-BLOCK] + [action] + [dolly-in] + [9:16, 1080x1920, 24fps]". 5s clips, motion 4/10, no in-clip cuts.
+3. WORKFLOW: sheet → 3 keyframes → Kling 2.1 image-to-video, 5s each, seed 42 → cut in CapCut.
+4. SOUND: ElevenLabs voice "Milo-warm" cloned once; rain -18dB, piano 60 BPM, same meow every scene; mix -14 LUFS.
+5. QUALITY: one style, 9:16, 24fps, motion 4/10.
+MILO: S1 walks in rain, lantern unlit. S2 lantern glows gold, rain turns to sparkles. S3 shares light with friends under one umbrella.
+CARRY-OVER: last frame of scene N = first frame of N+1, same seed 42, same LOCK-BLOCK; re-check scarf+eyes each cut.
